@@ -1,0 +1,19 @@
+﻿.has-dialog { overflow: hidden; }
+.destination { width: min(510px,calc(100% - 32px)); max-height: 86dvh; padding: clamp(25px,4vw,41px); border: 1px solid #255159; border-radius: 21px; background: linear-gradient(145deg,#092027,#040c10 68%); color: white; box-shadow: 0 30px 120px #000b; }
+.destination::backdrop { background: #000b; backdrop-filter: blur(5px); }
+.close-dialog { display: grid; place-items: center; border: 1px solid #324a50; border-radius: 50%; background: #061519; width: 35px; height: 35px; position: absolute; right: 15px; top: 15px; }
+.destination h2 { font-size: 30px; margin: 12px 0 15px; }
+.destination > p:not(.eyebrow),.form-success p { font-size: 15px; color: var(--soft); margin-top: 12px; }
+.destination .eyebrow { font-size: 10px; padding-right: 24px; }
+.capabilities { margin: 18px 0; padding-left: 20px; color: var(--soft); }
+.capabilities li { padding-block: 3px; }
+.capabilities li::marker { color: var(--cyan); }
+.dialog-action { margin-top: 16px; }
+.enquiry { display: grid; gap: 13px; }
+.enquiry label { display: grid; gap: 5px; color: var(--soft); font-size: 14px; }
+.enquiry input,.enquiry textarea { width: 100%; min-height: 42px; color: white; border: 1px solid #335157; border-radius: 8px; padding: 8px 11px; background: #01090c; font-size: 16px; }
+.enquiry textarea { resize: vertical; }
+.enquiry .btn { margin-top: 7px; justify-self: start; }
+.form-success { display: flex; align-items: flex-start; gap: 10px; margin-top: 20px; }
+.form-success svg { color: var(--cyan); }
+.form-error { font-size: 14px; }
