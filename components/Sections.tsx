@@ -1,28 +1,12 @@
 ﻿import Image from "next/image";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import { aiCapabilities, differentiators, principles } from "./content";
+import { aiCapabilities, differentiators } from "./content";
 import { Reveal } from "./Reveal";
 import { Wave } from "./Wave";
 
-import { ArchitectureReview } from "./ArchitectureReview";
 import { SectionHeading } from "./SectionHeading";
 
-export function About() {
-  return <section id="about" className="container block about" aria-labelledby="about-heading"><div className="about-top">
-    <div className="about-copy" data-loop>
-      <div className="section-heading">
-        <p className="eyebrow">Who we are</p>
-        <h2 id="about-heading">
-          <span className="about-line"><span>Technology Built</span></span>{" "}
-          <span className="about-line"><span>Around <em>Your Vision.</em></span></span>
-        </h2>
-      </div>
-      <p className="lead">COSMIAN TECHNOLOGIES is a technology and product engineering company established in 2023. We combine software engineering, artificial intelligence, and modern infrastructure to build meaningful digital solutions.</p>
-      <p className="body-copy">From intelligent applications to scalable enterprise platforms, we help businesses turn ambitious ideas into practical technology.</p>
-    </div>
-    <ArchitectureReview/>
-  </div><Statements items={principles}/></section>;
-}
+export { ArchitectureReview as About } from "./ArchitectureReview";
 
 function Statements({ items }: { items: string[][] }) {
   return <div className="statements">{items.map(([title,text],i)=><Reveal key={title} delay={i*.05}><h3>{title}</h3><p>{text}</p></Reveal>)}</div>;

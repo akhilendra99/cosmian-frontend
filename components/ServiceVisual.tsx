@@ -17,7 +17,7 @@ function ProductStack({ material }: { material: string }) {
       <g className={styles.plate} style={{animationDelay:(i*.28)+"s"}}>
         <path d="M-110 -4 0 -52 109 -5 109 5 0 54 -110 6Z" fill="#092932" stroke="#298894"/>
         <path d="M-110 -4 0 -54 109 -5 0 45Z" fill={"url(#"+material+")"} stroke="#68d9e2" strokeWidth="1.4"/>
-        <path d="M-90 -4 0 -45 88 -5 0 35Z" fill="none" stroke="#65d7dd" opacity=".35"/>
+        <path className={styles.circuit} pathLength="100" d="M-90 -4 0 -45 88 -5 0 35Z" fill="none" stroke="#65d7dd" opacity=".35"/>
         {i===2 ? <Code2 x="-20" y="-23" width="41" height="36" color="#baffff"/> :
           <path d="m-34 7 13-6 8 4 12-6 14 6 24-11" fill="none" stroke="#5cd9e3"/>}
       </g>
@@ -44,7 +44,7 @@ function ResponsiveDevices({ material }: { material:string }) {
       <rect x="348" y="105" width="78" height="137" rx="11" fill="#041116" stroke="#8cf5f7" strokeWidth="2"/>
       <rect x="354" y="114" width="66" height="117" rx="7" fill={"url(#"+material+")"}/>
       <path d="M374 118h25m-35 18h34" stroke="#80bcc4" strokeWidth="2.5"/>
-      {[27,16,34,24,39].map((h,i)=><rect key={h} x={363+i*10} y={191-h} width="6" height={h} rx="2" fill="#58d7df" opacity={.52+i*.09}/>)}
+      {[27,16,34,24,39].map((h,i)=><rect key={h} className={styles.bar} style={{animationDelay: `${-i*.45}s`}} x={363+i*10} y={191-h} width="6" height={h} rx="2" fill="#58d7df" opacity={.52+i*.09}/>)}
       <path d="M363 202h45m-45 9h31" stroke="#5c9ea6" strokeWidth="2.5"/>
     </g>
   </g>;
@@ -69,7 +69,7 @@ export function ServiceVisual({ id, focus }: { id: string; focus: [number, numbe
   const material = useId();
   const marker = <span className={styles.focusMark} style={{left:focus[0]+"%",top:focus[1]+"%"}}/>;
   if (id==="ai-solutions") return <div className={styles.art} aria-hidden="true">
-    <Image className={styles.aiImage} src="/assets/images/ai-ecosystem.png" alt="" width={1672} height={941} sizes="(max-width:767px) 88vw, 38vw"/>
+    <Image className={styles.aiImage} src="/assets/images/ai-ecosystem.png" alt="" width={1672} height={941} sizes="(max-width:900px) 90vw, (max-width:1536px) 47vw, 710px"/>
     <svg viewBox="0 0 560 315" className={styles.aiOverlay}>
       <Signal path="M164 94C224 108 170 115 220 132"/><Signal path="M341 126C382 118 346 104 399 94"/>
       <Signal path="M151 208Q184 199 213 184"/><Signal path="M358 185Q384 200 411 211"/>
