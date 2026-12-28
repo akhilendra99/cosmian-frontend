@@ -29,9 +29,9 @@ export const services: Service[] = [
 export const marqueeItems = ["AI Development","Product Engineering","Web & Mobile Apps","Generative AI","Cloud & DevOps"];
 
 export const principles = [
-  ["Innovation with Purpose","We use modern technologies to solve meaningful business problems."],
-  ["Engineering Excellence","We focus on scalable architecture, maintainable code, performance, and reliability."],
-  ["Collaborative Partnership","We work closely with clients throughout discovery, development, and delivery."],
+  ["Start with the people", "We work with your team to see where everyday tasks slow down and decide what to fix first."],
+  ["Design the system", "We map how your apps, data and cloud services fit together, including where AI can save real effort."],
+  ["Build together", "We put working software in your hands early so your feedback shapes the next release."],
 ];
 
 export const aiCapabilities = [
@@ -51,14 +51,14 @@ export const industries = [
 ];
 
 export const projects = [
-  {title:"AIMS2Health", category:"Healthcare / Telemedicine", image:"telemedicine-dashboard-concept.png",
-    description:"A telemedicine platform designed to simplify patient registration, family member management, online consultation scheduling, and doctor coordination.",
+  {title:"AIMS2Health", shortTitle:"AIMS2Health", tags:["Appointments","Video visits","Payments"], category:"Healthcare / Telemedicine", image:"telemedicine-dashboard-concept.png",
+    description:"Patients can register family members, book appointments and join video consultations. Doctors manage their schedules in the same platform.",
     features:["Patient registration and authentication","Email and phone OTP verification","Family member management","Patient consent workflow","Appointment scheduling","Razorpay payment integration","Doctor scheduling","Zoom meeting integration","Administrative management workflows"],
     technology:"React, Node.js, Express.js, MySQL, Razorpay, Zoom."},
-  {title:"HRMS Web & Mobile Application", category:"HR Technology", image:"hrms-dashboard-concept.png",
-    description:"A human resource management application concept showcasing workforce management, attendance, leave, payroll, and employee information."},
-  {title:"Enterprise Management Platform", category:"Enterprise Software", image:"enterprise-dashboard-concept.png",
-    description:"An enterprise management interface concept illustrating business modules, workflow management, user permissions, and operational dashboards."},
+  {title:"HRMS Web & Mobile Application", shortTitle:"HRMS", tags:["Attendance","Leave","Payroll"], category:"HR Technology", image:"hrms-dashboard-concept.png",
+    description:"Employees can check attendance and request leave on mobile. HR teams can review staffing, employee records and payroll on the web."},
+  {title:"Enterprise Management Platform", shortTitle:"Enterprise", tags:["Workflows","Permissions","Reporting"], category:"Enterprise Software", image:"enterprise-dashboard-concept.png",
+    description:"A shared dashboard brings business modules, approval workflows and access controls together so teams can see which tasks need attention."},
 ];
 
 export const differentiators = [
